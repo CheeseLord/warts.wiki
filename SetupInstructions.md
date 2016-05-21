@@ -1,6 +1,14 @@
-#Setup
+# Setup
+
+### Initial setup
+
 ```bash
-pip install virtualenv --upgrade
+sudo pip install virtualenv --upgrade
+```
+
+### Each time you run the game
+
+```bash
 make
 source venv/bin/activate # Enter virtual environment
 
