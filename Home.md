@@ -4,6 +4,8 @@
 
 ### Useful Links
 
+Misc notes that we've figured out: [[MiscNotes]]
+
 I copied these over from Spiffy, because they seemed useful.
 
 * Basic git help: https://gist.github.com/dunvi/5080965
