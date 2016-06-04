@@ -10,6 +10,7 @@
 ### Helpful notes
 
 * 3D Modeling, including exporting models for use with Panda3d: [[notes:Modeling]]
+* Git resources: [[notes:Git]]
 * Other miscellaneous things that we've figured out: [[notes:Misc]]
 
 Old links that I copied over from Spiffy:
