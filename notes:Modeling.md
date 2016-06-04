@@ -22,6 +22,32 @@ You need to export them into Panda3D's special "egg" file format. Blender can't 
 
 You should now be able to export models from Blender using File > Export > Panda3d (.egg)
 
-## Blender Resources
+## Caveats, cautions, warnings
+
+* YABEE seems to only export the things you currently have selected, so before you export your model, make sure you select all the objects in it. You can hit "a" (possibly twice) in Blender to select all.
+
+## Blender resources
 
 * A very basic introduction that I found helpful: https://cgcookie.com/course/blender-basics/
+
+## Other misc notes
+
+* You can preview a Panda egg using the 'pview' command (from a terminal).
+* In principle, once you've created a model, you can add the model to the world by just calling
+
+  ```python
+  model = loader.loadModel("path goes here")
+  model.reparentTo(render)
+  ```
+
+  See:
+  * https://www.panda3d.org/manual/index.php/Loading_Models
+
+  The filepaths are kinda weird. That page also describes what you need to do if you want to load based on a filepath relative to the actual program's location.
+
+  As far as positioning, rotating, and scaling the model so it's visible and
+sanely-sized, you're pretty much on your own. But see:
+
+  * https://www.panda3d.org/manual/index.php/Common_State_Changes
+
+  for a quick overview of the functions to set those parameters.
