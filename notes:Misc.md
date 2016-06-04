@@ -1,1 +1,2 @@
 * Panda3D examples are in: /usr/share/panda3d/samples
+* For information about using the mouse in Panda3D, including how to disable the default camera driver (which controls the camera based on the mouse), see https://www.panda3d.org/manual/index.php/Mouse_Support
