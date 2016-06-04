@@ -1,0 +1,1 @@
+* Panda3D examples are in: /usr/share/panda3d/samples
