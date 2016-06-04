@@ -2,12 +2,17 @@
 
 * Instructions for setting everything up: [[SetupInstructions]]
 
-### Useful Links
+### Game Planning
 
-* Misc notes that we've figured out: [[MiscNotes]]
-* Blender resources: [[BlenderResources]]
+* Misc. brainstorming: [[plan:Brainstorm]]
+  * TODO: split this into other planning pages. -- Greg
 
-I copied these over from Spiffy, because they seemed useful.
+### Helpful notes
+
+* 3D Modeling, including exporting models for use with Panda3d: [[notes:Modeling]]
+* Other miscellaneous things that we've figured out: [[notes:Misc]]
+
+Old links that I copied over from Spiffy:
 
 * Basic git help: https://gist.github.com/dunvi/5080965
 * Tags in git (used for marking important points in history, such as release versions): http://learn.github.com/p/tagging.html
