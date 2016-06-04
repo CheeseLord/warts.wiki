@@ -4,7 +4,8 @@
 
 ### Useful Links
 
-Misc notes that we've figured out: [[MiscNotes]]
+* Misc notes that we've figured out: [[MiscNotes]]
+* Blender resources: [[BlenderResources]]
 
 I copied these over from Spiffy, because they seemed useful.
 
