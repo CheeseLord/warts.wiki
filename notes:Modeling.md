@@ -26,6 +26,10 @@ You should now be able to export models from Blender using File > Export > Panda
 
 * YABEE seems to only export the things you currently have selected, so before you export your model, make sure you select all the objects in it. You can hit "a" (possibly twice) in Blender to select all.
 
+## Tutorials
+
+* Creating a first model: [[notes:FirstModelTutorial]]
+
 ## Blender resources
 
 * A very basic introduction that I found helpful: https://cgcookie.com/course/blender-basics/
