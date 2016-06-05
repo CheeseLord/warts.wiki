@@ -13,4 +13,4 @@
 * Notes related to Panda3D: [[notes:Panda3D]]
 * Git resources: [[notes:Git]]
 * Other miscellaneous things that we've figured out: [[notes:Misc]]
-* Opensource game art [[here:http://opengameart.org/]]
+* Opensource game art [here](http://opengameart.org/)
