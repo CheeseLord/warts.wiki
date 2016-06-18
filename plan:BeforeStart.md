@@ -6,17 +6,17 @@
   * Need a public IP, do something with the firewall
   * Joel says this should be possible
 * How do I shot UDP?
-* How to avoid EADDRINUSE when shutting down
+* (theoretically done) How to avoid EADDRINUSE when shutting down
   * In Spiffy, we decided that the answer was to shut down the clients before the server (see http://hea-www.harvard.edu/%7Efine/Tech/addrinuse.html), which means having a structured shutdown procedure where the server probably tells all the clients to disconnect, gives them some time to disconnect, and then shuts down itself.
 
 ### Panda3D
 
-* Import models
+* (done) Import models
 * Move and turn models (smoothly)
 * Use model animations
 * Play sound
-* Detect keyboard and mouse input -- done
-* Convert mouse click location to world coordinates -- mostly done
+* (done) Detect keyboard and mouse input
+* (mostly done) Convert mouse click location to world coordinates
 
 ### Modeling
 
