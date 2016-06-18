@@ -6,6 +6,7 @@
 
 * Misc. brainstorming: [[plan:Brainstorm]]
   * TODO: split this into other planning pages. -- Greg
+* Things we should figure out how to do before diving into coding: [[plan:BeforeStart]]
 
 ### Helpful notes
 
