@@ -11,7 +11,6 @@
 * Import models
 * Move and turn models (smoothly)
 * Use model animations
-
 * Detect keyboard and mouse input -- done
 * Convert mouse click location to world coordinates -- mostly done
 
