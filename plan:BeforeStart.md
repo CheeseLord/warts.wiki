@@ -11,6 +11,7 @@
 
 ### Panda3D
 
+* Text, menus, GUIs
 * (done) Import models
 * Move and turn models (smoothly)
 * Use model animations
