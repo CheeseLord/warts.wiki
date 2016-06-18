@@ -5,6 +5,9 @@
 * How can one of us create a server and another of us connect to it?
   * Need a public IP, do something with the firewall
   * Joel says this should be possible
+* How do I shot UDP?
+* How to avoid EADDRINUSE when shutting down
+  * In Spiffy, we decided that the answer was to shut down the clients before the server (see http://hea-www.harvard.edu/%7Efine/Tech/addrinuse.html), which means having a structured shutdown procedure where the server probably tells all the clients to disconnect, gives them some time to disconnect, and then shuts down itself.
 
 ### Panda3D
 
@@ -20,3 +23,9 @@
 * How to texture a model
 * How to add animations to a model
 * More?? I'm not sure we know all of the problems here.
+
+
+
+## Architectural questions to solve before we get too far in the coding
+
+* How to keep client and server in sync?
