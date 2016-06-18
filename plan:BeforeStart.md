@@ -22,7 +22,7 @@
 
 ### Modeling
 
-* How to texture a model
+* How to texture a model (and have the texture visible in Panda3D)
 * How to add animations to a model
 * More?? I'm not sure we know all of the problems here.
 
