@@ -14,6 +14,7 @@
 * (done) Import models
 * Move and turn models (smoothly)
 * Use model animations
+* Make a model follow the ups and downs of the ground on which it walks
 * Play sound
 * (done) Detect keyboard and mouse input
 * (mostly done) Convert mouse click location to world coordinates
