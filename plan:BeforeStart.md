@@ -28,4 +28,5 @@
 
 ## Architectural questions to solve before we get too far in the coding
 
+* What library/framework to use for networking? Bare sockets are kind of a pain...
 * How to keep client and server in sync?
