@@ -31,4 +31,5 @@
 ## Architectural questions to solve before we get too far in the coding
 
 * What library/framework to use for networking? Bare sockets are kind of a pain...
+  * Let's try Twisted. [Panda3D's website](https://www.panda3d.org/manual/index.php/Main_Loop) says that Panda3D doesn't need to own the event loop, and in fact specifically names Twisted as an example of where you wouldn't want it to.
 * How to keep client and server in sync?
