@@ -1,7 +1,8 @@
 ## Tutorial: creating, texturing, and exporting a model
 
-**Note:** This tutorial is not quite right. I seem to have missed a step; if
-you follow the steps below, it won't work quite right.
+**Note:** This tutorial is not quite right. I seem to have missed a step; if you follow the steps below, it won't work quite right. In particular, for me, the cube and sphere each comes out monochromatic (with a color that seems vaguely related to the colors in its texture -- possibly the average of the 4 corner pixels?)
+
+* I just tried diffing a working egg with a monochromatic egg, and playing around with what I could change to make the monochromatic one have real textures. It turns out that if you delete every instance of the string `"UV coord" ` (_including_ the quotes; as in: run `%s/"UV coord" //g` in vim), that makes the textures work. Not sure why yet. -- Greg
 
 First, look at the basic introduction to Blender (the cgcookie one) to learn
 enough to handle simple navigation.
