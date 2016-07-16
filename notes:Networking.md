@@ -6,3 +6,9 @@
 
 * List of examples: http://twistedmatrix.com/documents/current/core/examples/
 * FAQ: http://twistedmatrix.com/trac/wiki/FrequentlyAskedQuestions
+
+Some misc tutorials; not sure if these are any good:
+
+* http://twistedmatrix.com/documents/current/core/howto/tutorial/index.html
+* http://krondo.com/an-introduction-to-asynchronous-programming-and-twisted/
+* http://itamarst.org/writings/OSCON03/twisted_internet-0.html
