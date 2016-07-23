@@ -9,7 +9,9 @@
 
 Specific topics:
 
-* Deferreds: http://twistedmatrix.com/documents/current/core/howto/defer.html
+* Deferreds:
+  * Using: http://twistedmatrix.com/documents/current/core/howto/defer.html
+  * Generating: http://twistedmatrix.com/documents/12.1.0/core/howto/gendefer.html
 
 Some misc tutorials; not sure if these are any good:
 
