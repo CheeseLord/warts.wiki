@@ -7,6 +7,10 @@
 * List of examples: http://twistedmatrix.com/documents/current/core/examples/
 * FAQ: http://twistedmatrix.com/trac/wiki/FrequentlyAskedQuestions
 
+Specific topics:
+
+* Deferreds: http://twistedmatrix.com/documents/current/core/howto/defer.html
+
 Some misc tutorials; not sure if these are any good:
 
 * http://twistedmatrix.com/documents/current/core/howto/tutorial/index.html
