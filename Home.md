@@ -19,5 +19,5 @@
 * 3D Modeling, including exporting models for use with Panda3d: [[notes:Modeling]]
 * Notes related to Panda3D: [[notes:Panda3D]]
 * Git resources: [[notes:Git]]
-* Other miscellaneous things that we've figured out: [[notes:Misc]]
+* Other miscellaneous useful notes: [[notes:Misc]]
 * Opensource game art exists such as [here](http://opengameart.org/) or [here](http://www.blendswap.com/)
