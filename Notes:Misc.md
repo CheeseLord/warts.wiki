@@ -1,2 +1,3 @@
-Python Notes:
-  * Advanced logging tutorial: [logging](https://docs.python.org/2/howto/logging-cookbook.html#logging-cookbook)
+Python logging links:
+  * [Basic tutorial](https://docs.python.org/2/howto/logging.html)
+  * [Advanced tutorial](https://docs.python.org/2/howto/logging-cookbook.html#logging-cookbook)
