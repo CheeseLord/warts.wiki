@@ -8,7 +8,7 @@
   * TODO: split this into other planning pages. -- Greg
 * Things to figure out before we start coding: [[plan:BeforeStart]]
 * Networking [reddit thread](https://www.reddit.com/r/Python/comments/iifh4/what_is_a_good_way_to_develop_multiplayer_games/)
-* Time ticks: [[plan:TimeTicks]]
+* Animation and time ticks: [[plan:Animation]]
 
 ### Conventions
 
