@@ -14,3 +14,10 @@ Possible difficulties:
 * Need to send some information about where the enemy units are going.
 * But don't send information about future moves, because that gives unfair animation. Just the current destination.
   * Well, maybe when we're like 2 ticks away from current destination, if there's a move queued, then send it.
+
+Plan for how to proceed:
+
+* First, add very long ticks to the server. Like 1s or 2s. Have the obelisks teleport on the next tick, rather than immediately.
+* Next, have the obelisks "move" by a series of small teleports, one on each tick. Still a server-only change.
+* ???
+* Profit
