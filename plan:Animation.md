@@ -19,5 +19,8 @@ Plan for how to proceed:
 
 * First, add very long ticks to the server. Like 1s or 2s. Have the obelisks teleport on the next tick, rather than immediately.
 * Next, have the obelisks "move" by a series of small teleports, one on each tick. Still a server-only change.
+* Then have the _client_ interpolate between those teleports, so that the obelisks look like they're moving smoothly (or at least, as smoothly as possible given the client's framerate).
+  * I'm not sure how much work we want to put in at this stage to have the obelisks not all be 1/10 second behind the server.
+* Once the client is interpolating, then I think we're ready to start animating them. Probably using the panda, because none of us know how to create our own animations yet.
 * ???
 * Profit
