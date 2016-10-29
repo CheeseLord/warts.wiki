@@ -33,7 +33,7 @@ make
 
 If you have a different version of Python (such as Anaconda), you may need to run
 ```bash
-make PYTHON=/usr/bin/python
+make PYTHON=/usr/bin/python2.7
 ```
 
 ### To enter a virtualenv from which you can run the right Python
