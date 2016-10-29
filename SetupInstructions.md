@@ -31,6 +31,11 @@ Run `make`. This will take a while the first time and may print some warnings (T
 make
 ```
 
+If you have a different version of Python (such as Anaconda), you may need to run
+```bash
+make PYTHON=/usr/bin/python
+```
+
 ### To enter a virtualenv from which you can run the right Python
 
 ```bash
