@@ -2,11 +2,24 @@
 
 ## Initial setup
 
+### Get virtualenv
+
 ```bash
 sudo pip install virtualenv --upgrade
 ```
 
+### Get Panda3D
+
 Install Panda3D to your system Python. (Panda3D doesn't really support virtualenv, so we're using vext, which is a hack that makes Python packages from your system installation available in a virtualenv.)
+
+* Go to https://www.panda3d.org/.
+* Click "Download".
+* Select "Panda3D SDK for Developers".
+* Choose the latest stable version.
+* You should be taken to a page with a big, obvious button/link for your OS. Click it.
+* Select the right one for your particular version and architecture (32-bit/64-bit -- on Linux systems, you can determine which one you have by running `uname -a`).
+
+### Clone the repository and build it
 
 Run `make`. This will take a while the first time and may print some warnings (TODO: figure out how to fix these).
 
