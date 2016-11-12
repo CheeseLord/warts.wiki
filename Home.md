@@ -9,6 +9,7 @@
 * Things to figure out before we start coding: [[plan:BeforeStart]]
 * Networking [reddit thread](https://www.reddit.com/r/Python/comments/iifh4/what_is_a_good_way_to_develop_multiplayer_games/)
 * Animation and time ticks: [[plan:Animation]]
+* Coordinate systems: [[plan:Coordinates]]
 
 ### Conventions
 
