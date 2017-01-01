@@ -30,6 +30,10 @@ You should now be able to export models from Blender using File > Export > Panda
 
 * Creating a first model: [[notes:FirstModelTutorial]]
 
+Mesh/armature models and animations:
+* [https://wiki.blender.org/index.php/Doc:2.6/Tutorials/Your_First_Animation/1.A_static_Gingerbread_Man]
+* [https://wiki.blender.org/index.php/Doc:2.6/Tutorials/Your_First_Animation/2.Animation]
+
 ## Blender resources
 
 * A very basic introduction that I found helpful: https://cgcookie.com/course/blender-basics/
