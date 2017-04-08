@@ -1,4 +1,5 @@
 * Panda3D examples are in: /usr/share/panda3d/samples
+  * And explanations about what they demonstrate are at: https://www.panda3d.org/manual/index.php/Sample_Programs_in_the_Distribution (I think it's talking about the same examples, anyway).
 * Coordinates (position, heading, scale): https://www.panda3d.org/manual/index.php/Common_State_Changes
 * Keyboard input: https://www.panda3d.org/manual/index.php/Keyboard_Support
 * Mouse input: https://www.panda3d.org/manual/index.php/Mouse_Support
