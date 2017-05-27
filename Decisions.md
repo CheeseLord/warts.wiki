@@ -8,4 +8,4 @@
 ### Client/server responsibility split
 
 * Do pathfinding on the server.
-  * Why did we think this was a good idea?
+  * Why did we think this was a good idea??
