@@ -11,6 +11,10 @@
 * Animation and time ticks: [[plan:Animation]]
 * Coordinate systems: [[plan:Coordinates]]
 
+Putting this one here because I couldn't find a better section:
+
+* Decisions we've made, and the reasons we made them: [[Decisions]]
+
 ### Conventions
 
 [[CodingConventions]]
