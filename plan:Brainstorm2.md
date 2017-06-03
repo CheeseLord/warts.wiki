@@ -17,7 +17,7 @@ Lose conditions:
   * Okay (and encouraged) for difficulty to ramp up over time, though
 * As long as there are enough of these and avoiding them is hard, they can make the game; it's not as important what the win condition is.
 
-Transporation:
+Transportation:
 
 * Some sort of cost for moving resources/units
 * Multiple means of transportation (horses, trains, foot, etc.)
