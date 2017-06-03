@@ -4,8 +4,10 @@
 
 ### Game Planning
 
-* Misc. brainstorming: [[plan:Brainstorm]]
-  * TODO: split this into other planning pages. -- Greg
+* Misc. brainstorming:
+  * [[plan:Brainstorm]]
+    * TODO: split this into other planning pages. -- Greg
+  * [[plan:Brainstorm2]]
 * Random ideas that may or may not get implemented: [[plan:RandomIdeas]]
 * Things to figure out before we start coding: [[plan:BeforeStart]]
 * Networking [reddit thread](https://www.reddit.com/r/Python/comments/iifh4/what_is_a_good_way_to_develop_multiplayer_games/)
