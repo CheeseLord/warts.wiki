@@ -13,6 +13,7 @@
 * Networking [reddit thread](https://www.reddit.com/r/Python/comments/iifh4/what_is_a_good_way_to_develop_multiplayer_games/)
 * Animation and time ticks: [[plan:Animation]]
 * Coordinate systems: [[plan:Coordinates]]
+* Minimal Playable Game: [[Minimal Playable Game]]
 
 Putting this one here because I couldn't find a better section:
 
