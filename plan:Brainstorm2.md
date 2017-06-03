@@ -16,3 +16,9 @@ Lose conditions:
 * Don't want to just have an absolute cutoff in time ("complete mission in 15m or you fail")
   * Okay (and encouraged) for difficulty to ramp up over time, though
 * As long as there are enough of these and avoiding them is hard, they can make the game; it's not as important what the win condition is.
+
+Transporation:
+
+* Some sort of cost for moving resources/units
+* Multiple means of transportation (horses, trains, foot, etc.)
+  * Different pros/cons for each
