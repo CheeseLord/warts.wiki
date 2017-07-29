@@ -8,6 +8,7 @@ Install the following:
 
 * `git` (of course)
 * `python` version 2.7
+* `pip` (the package may be called something like `python-pip`)
 
 ### Get Panda3D
 
