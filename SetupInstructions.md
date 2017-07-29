@@ -36,13 +36,57 @@ Clone the repository:
 
 * `git clone https://github.com/CheeseLord/warts.git <local directory>`
 
+Setup commit hooks:
+
+* In the root directory of the git checkout, run `./bin/setup.sh`
+
+Build the virtualenv:
+
+* In the root directory of the git checkout, run `make`
+
+This will take a little while the first time, and probably print the following error message:
+
+```
+  TEST FAILED: build/bdist.linux-x86_64/wheel/ does NOT support .pth files
+  error: bad install directory or PYTHONPATH
+  
+  You are attempting to install a package to a directory that is not
+  on PYTHONPATH and which Python does not read ".pth" files from.  The
+  installation directory you specified (via --install-dir, --prefix, or
+  the distutils default setting) was:
+  
+      build/bdist.linux-x86_64/wheel/
+  
+  and your PYTHONPATH environment variable currently contains:
+  
+      ''
+  
+  Here are some of your options for correcting the problem:
+  
+  * You can choose a different installation directory, i.e., one that is
+    on PYTHONPATH or supports .pth files
+  
+  * You can add the installation directory to the PYTHONPATH environment
+    variable.  (It must then also be on PYTHONPATH whenever you run
+    Python and want to use the package(s) you are installing.)
+  
+  * You can set up the installation directory to support ".pth" files by
+    using one of the approaches described here:
+  
+    https://setuptools.readthedocs.io/en/latest/easy_install.html#custom-installation-locations
+  
+  
+  Please make the appropriate changes for your system and try again.
+  
+  ----------------------------------------
+  Failed building wheel for vext.panda3d
+```
+
+This error message is expected and seems to be harmless. We believe it has to do with the somewhat janky package (`vext`) that we're using to pretend Panda3D is part of the virtualenv. (TODO: Figure out how to fix it.)
+
+
+
 # Old stuff (TODO: Move up)
-
-
-
-### Clone the repository and build it
-
-Run `make`. This will take a while the first time and may print some warnings (TODO: figure out how to fix these).
 
 ## Each time you run the game
 
