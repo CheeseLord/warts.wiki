@@ -7,6 +7,7 @@
 Install:
 
 * `git` (of course)
+* `python` version 2.7
 
 ### Instructions
 
