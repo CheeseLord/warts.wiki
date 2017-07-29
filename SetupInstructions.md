@@ -58,7 +58,7 @@ git clone https://github.com/CheeseLord/warts.git {warts}
 
 where `{warts}` is the location where you want to put your git checkout.
 
-Note: in below commands, I will continue to use `{warts}` to indicate the root of the git checkout.
+**Note:** in below commands, I will continue to use `{warts}` to indicate the root of the git checkout.
 
 ### Setup commit hooks
 
