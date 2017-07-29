@@ -6,7 +6,7 @@
 
 Install the following through your package manager:
 
-* `git` (of course)
+* `git`
 * `python` version 2.7
 * `python-dev` (same version as Python)
 * `pip` (the package may be called something like `python-pip`)
@@ -56,18 +56,27 @@ Run:
 git clone https://github.com/CheeseLord/warts.git {warts}
 ```
 
-where `{warts}` is whatever directory you want to 
+where `{warts}` is the location where you want to put your git checkout.
 
-In below commands, I will use `{warts}` to indicate the directory 
-All below commands need to be run from the root of your checkout, so after the above you'll want to `cd <local directory>`.
+Note: in below commands, I will continue to use `{warts}` to indicate the root of the git checkout.
 
-Setup commit hooks:
+### Setup commit hooks
 
-* In the root directory of the git checkout, run `./bin/setup.sh`
+Run:
 
-Build the virtualenv:
+```bash
+cd {warts}
+./bin/setup.sh
+```
 
-* In the root directory of the git checkout, run `make`
+### Build the virtualenv
+
+Run:
+
+```bash
+cd {warts}
+make
+```
 
 This will take a little while the first time, and probably print the following error message:
 
@@ -109,34 +118,36 @@ This will take a little while the first time, and probably print the following e
 
 This error message is expected and seems to be harmless. We believe it has to do with the somewhat janky package (`vext`) that we're using to pretend Panda3D is part of the virtualenv. (TODO: Figure out how to fix it.)
 
+## Actually run the game
 
-
-# Old stuff (TODO: Move up)
-
-## Each time you run the game
-
-### To make sure all package dependencies are appropriately met
+To start a server:
 
 ```bash
-make
+cd {warts}
+./warts server
 ```
 
-If you have a different version of Python (such as Anaconda), you may need to run
+To start a client:
+
+```bash
+cd {warts}
+./warts client
+```
+
+If someone else is running the server, then you'll need to pass their IP address to the client:
+
+```bash
+./warts client --host 12.34.56.78
+```
+
+# Troubleshooting
+
+## Panda3D
+
+### Can't import Panda3D
+
+If you have a second version of Python installed (such as Anaconda), you'll need to make sure you're not using it instead of the one you want. Try running `/usr/bin/python2.7` directly, and see if you can import panda3d in it. If so, then you can build the WaRTS virtualenv using:
+
 ```bash
 make PYTHON=/usr/bin/python2.7
-```
-
-### To enter a virtualenv from which you can run the right Python
-
-```bash
-source venv/bin/activate # Enter virtual environment
-
-# to deactivate the virtual environment run
-deactivate
-```
-
-### Alternatively, to just run the game
-
-```bash
-{repository root}/warts
 ```
