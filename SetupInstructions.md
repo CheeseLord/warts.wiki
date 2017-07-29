@@ -2,6 +2,20 @@
 
 ## Initial setup
 
+### Needed packages
+
+Install:
+
+* `git` (of course)
+
+### Instructions
+
+Clone the repository:
+
+* `git clone https://github.com/CheeseLord/warts.git <local directory>`
+
+# Old stuff (TODO: Move up)
+
 ### Get virtualenv
 
 ```bash
