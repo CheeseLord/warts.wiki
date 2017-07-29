@@ -8,6 +8,7 @@ Install the following:
 
 * `git` (of course)
 * `python` version 2.7
+* `python-dev` (same version as Python)
 * `pip` (the package may be called something like `python-pip`)
 
 ### Get virtualenv
