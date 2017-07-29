@@ -44,7 +44,7 @@ Install Panda3D to your system Python. (Panda3D doesn't really support virtualen
 * You should be taken to a page with a big, obvious button/link for your OS. Click it.
 * Select the right one for your particular version and architecture (32-bit/64-bit -- on Linux systems, you can determine which one you have by running `uname -a`).
 
-*Note:* Before you start messing around with the virtualenv and stuff, do the following quick check that Panda3D is installed correctly. Start Python, and try running `import panda3d`. If this doesn't work, see below under "Troubleshooting".
+**Note:** Before you start messing around with the virtualenv and stuff, do the following quick check that Panda3D is installed correctly. Start Python, and try running `import panda3d`. If this doesn't work, see below under "Troubleshooting".
 
 ## Setup WaRTS
 
