@@ -10,6 +10,12 @@ Install the following:
 * `python` version 2.7
 * `pip` (the package may be called something like `python-pip`)
 
+### Get virtualenv
+
+```bash
+sudo -H pip install virtualenv --upgrade
+```
+
 ### Get Panda3D
 
 Install Panda3D to your system Python. (Panda3D doesn't really support virtualenv, so we're using vext, which is a hack that makes Python packages from your system installation available in a virtualenv.)
@@ -31,11 +37,6 @@ Clone the repository:
 
 # Old stuff (TODO: Move up)
 
-### Get virtualenv
-
-```bash
-sudo pip install virtualenv --upgrade
-```
 
 
 ### Clone the repository and build it
