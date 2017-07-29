@@ -1,23 +1,39 @@
 # Setup
 
-## Initial setup
+## Install dependencies
 
-### Install easy prerequisites
+### Misc packages
 
-Install the following:
+Install the following through your package manager:
 
 * `git` (of course)
 * `python` version 2.7
 * `python-dev` (same version as Python)
 * `pip` (the package may be called something like `python-pip`)
 
-### Get virtualenv
+### virtualenv
+
+Install virtualenv:
 
 ```bash
 sudo -H pip install virtualenv --upgrade
 ```
 
-### Get Panda3D
+### git-lfs
+
+Install git-lfs. This is used to store game assets (large-ish binary files) outside of the main git repo but still access them as if they were part of the same tree.
+
+* Go to https://git-lfs.github.com/
+* Click the big obvious "Install" button.
+* Select your preferred installation method and follow the instructions.
+
+After installing the package, run:
+
+```bash
+git lfs install
+```
+
+### Panda3D
 
 Install Panda3D to your system Python. (Panda3D doesn't really support virtualenv, so we're using vext, which is a hack that makes Python packages from your system installation available in a virtualenv.)
 
@@ -28,13 +44,22 @@ Install Panda3D to your system Python. (Panda3D doesn't really support virtualen
 * You should be taken to a page with a big, obvious button/link for your OS. Click it.
 * Select the right one for your particular version and architecture (32-bit/64-bit -- on Linux systems, you can determine which one you have by running `uname -a`).
 
-Before you start messing around with the virtualenv and stuff, do the following quick check that Panda3D is installed correctly. Start Python, and try running `import panda3d`.
+*Note:* Before you start messing around with the virtualenv and stuff, do the following quick check that Panda3D is installed correctly. Start Python, and try running `import panda3d`. If this doesn't work, see below under "Troubleshooting".
 
-### Instructions
+## Setup WaRTS
 
-Clone the repository:
+### Clone the repository
 
-* `git clone https://github.com/CheeseLord/warts.git <local directory>`
+Run:
+
+```bash
+git clone https://github.com/CheeseLord/warts.git {warts}
+```
+
+where `{warts}` is whatever directory you want to 
+
+In below commands, I will use `{warts}` to indicate the directory 
+All below commands need to be run from the root of your checkout, so after the above you'll want to `cd <local directory>`.
 
 Setup commit hooks:
 
