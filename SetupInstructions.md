@@ -137,6 +137,7 @@ cd {warts}
 If someone else is running the server, then you'll need to pass their IP address to the client:
 
 ```bash
+cd {warts}
 ./warts client --host 12.34.56.78
 ```
 
