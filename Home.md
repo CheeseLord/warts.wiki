@@ -1,6 +1,7 @@
 ### Getting Started
 
 * Instructions for setting everything up: [[SetupInstructions]]
+* How to add new tests: [[AddingTests]]
 
 ### Game Planning
 
